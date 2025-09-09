@@ -1,2 +1,2 @@
 # Mondrian-Painting
-A Mondrian painting project using CSS Grid
+A Mondrian painting project made by using CSS Grid.
